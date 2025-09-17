@@ -1,0 +1,16 @@
+services:
+  notebook:
+    build: ./notebook
+    volumes:
+      - ./data/:/home/nb_user/data/
+      - ./notebook/src/:/home/nb_user/notebooks/
+    networks:
+      notebook-net:
+        ipv4_address: "192.168.96.101"
+
+networks:
+  notebook-net:
+    ipam:
+      driver: default
+      config:
+        - subnet: "192.168.96.0/24"

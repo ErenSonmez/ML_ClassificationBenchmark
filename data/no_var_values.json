@@ -1,0 +1,82 @@
+{
+  "cap-shape": {
+    "conical": "poisonous",
+    "sunken": "edible"
+  },
+  "cap-surface": {
+    "grooves": "poisonous"
+  },
+  "cap-color": {
+    "green": "edible",
+    "purple": "edible"
+  },
+  "bruises": {},
+  "odor": {
+    "almond": "edible",
+    "anise": "edible",
+    "creosote": "poisonous",
+    "fishy": "poisonous",
+    "foul": "poisonous",
+    "musty": "poisonous",
+    "pungent": "poisonous",
+    "spicy": "poisonous"
+  },
+  "gill-attachment": {},
+  "gill-spacing": {},
+  "gill-size": {},
+  "gill-color": {
+    "buff": "poisonous",
+    "green": "poisonous",
+    "orange": "edible",
+    "red": "edible"
+  },
+  "stalk-shape": {},
+  "stalk-root": {
+    "rooted": "edible"
+  },
+  "stalk-surface-above-ring": {},
+  "stalk-surface-below-ring": {},
+  "stalk-color-above-ring": {
+    "buff": "poisonous",
+    "cinnamon": "poisonous",
+    "gray": "edible",
+    "orange": "edible",
+    "red": "edible",
+    "yellow": "poisonous"
+  },
+  "stalk-color-below-ring": {
+    "buff": "poisonous",
+    "cinnamon": "poisonous",
+    "gray": "edible",
+    "orange": "edible",
+    "red": "edible",
+    "yellow": "poisonous"
+  },
+  "veil-color": {
+    "brown": "edible",
+    "orange": "edible",
+    "yellow": "poisonous"
+  },
+  "ring-number": {
+    "none": "poisonous"
+  },
+  "ring-type": {
+    "flaring": "edible",
+    "large": "poisonous",
+    "none": "poisonous"
+  },
+  "spore-print-color": {
+    "buff": "edible",
+    "green": "poisonous",
+    "orange": "edible",
+    "purple": "edible",
+    "yellow": "edible"
+  },
+  "population": {
+    "abundant": "edible",
+    "numerous": "edible"
+  },
+  "habitat": {
+    "waste": "edible"
+  }
+}
